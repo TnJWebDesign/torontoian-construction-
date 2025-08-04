@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trontonian Construction | Premium Construction Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FFD700',
+                        secondary: '#000000',
+                        accent: '#FFC000',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .nav-link:hover {
+            color: #FFD700 !important;
+        }
+        .booking-form input, .booking-form select, .booking-form textarea {
+            background-color: rgba(0,0,0,0.7);
+            border: 1px solid #FFD700;
+            color: white;
+        }
+        .booking-form input:focus, .booking-form select:focus, .booking-form textarea:focus {
+            outline: none;
+            border-color: #FFC000;
+            box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.3);
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(255, 215, 0, 0.2);
+        }
+        .testimonial-card {
+            background: rgba(0,0,0,0.7);
+            border-left: 4px solid #FFD700;
+        }
+        .page-transition {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body class="bg-secondary text-white min-h-screen flex flex-col">
+    <!-- Navigation -->
+    <nav class="bg-black py-4 px-6 shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#home" class="text-2xl font-bold text-primary flex items-center">
+                <i class="fas fa-hammer mr-2"></i>
+                <span>TRONTONIAN</span>
+                <span class="text-white">CONSTRUCTION</span>
+            </a>
+            
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="nav-link text-white hover:text-primary transition">Home</a>
+                <a href="#services" class="nav-link text-white hover:text-primary transition">Services</a>
+                <a href="#projects" class="nav-link text-white hover:text-primary transition">Projects</a>
+                <a href="#about" class="nav-link text-white hover:text-primary transition">About</a>
+                <a href="#testimonials" class="nav-link text-white hover:text-primary transition">Testimonials</a>
+                <a href="#hours" class="nav-link text-white hover:text-primary transition">Hours</a>
+                <a href="#booking" class="nav-link text-white hover:text-primary transition">Book Now</a>
+            </div>
+            
+            <button id="mobile-menu-button" class="md:hidden text-primary focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-black py-4 px-6">
+            <div class="flex flex-col space-y-4">
+                <a href="#home" class="nav-link text-white hover:text-primary transition">Home</a>
+                <a href="#services" class="nav-link text-white hover:text-primary transition">Services</a>
+                <a href="#projects" class="nav-link text-white hover:text-primary transition">Projects</a>
+                <a href="#about" class="nav-link text-white hover:text-primary transition">About</a>
+                <a href="#testimonials" class="nav-link text-white hover:text-primary transition">Testimonials</a>
+                <a href="#hours" class="nav-link text-white hover:text-primary transition">Hours</a>
+                <a href="#booking" class="nav-link text-white hover:text-primary transition">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        <!-- Home Page -->
+        <section id="home" class="page-transition min-h-screen flex items-center relative overflow-hidden">
+            <div class="absolute inset-0 bg-black opacity-70"></div>
+            <div class="bg-[url(https://www.luxxu.net/blog/wp-content/uploads/2017/08/Luxury-Homes-That-Give-Modern-Living-A-Whole-New-Meaning-Invisible-House.jpg)] bg-cover bg-center absolute inset-0"></div>
+            
+            <div class="container mx-auto px-6 relative z-10 py-20">
+                <div class="max-w-2xl">
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6 text-primary">Building Excellence Since 2005</h1>
+                    <p class="text-xl mb-8">Trontonian Construction delivers premium construction services with unmatched quality and professionalism.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#booking" class="bg-primary hover:bg-accent text-black font-bold py-3 px-6 rounded transition duration-300">Book Consultation</a>
+                        <a href="#services" class="border-2 border-primary hover:bg-primary hover:text-black text-primary font-bold py-3 px-6 rounded transition duration-300">Our Services</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Page -->
+        <section id="services" class="page-transition py-20 bg-secondary">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold mb-4 text-primary">Our Services</h2>
+                    <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+                    <p class="max-w-2xl mx-auto text-lg">Comprehensive construction solutions tailored to your needs</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div class="service-card bg-black p-8 rounded-lg shadow-lg transition duration-300">
+                        <div class="text-primary text-4xl mb-4">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Residential Construction</h3>
+                        <p class="mb-4">Custom home building and renovations with attention to detail and quality craftsmanship.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> New home construction</li>
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Home additions</li>
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Complete renovations</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Service 2 -->
+                    <div class="service-card bg-black p-8 rounded-lg shadow-lg transition duration-300">
+                        <div class="text-primary text-4xl mb-4">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Commercial Construction</h3>
+                        <p class="mb-4">Professional commercial building services for businesses of all sizes.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Office buildings</li>
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Retail spaces</li>
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Restaurant build-outs</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Service 3 -->
+                    <div class="service-card bg-black p-8 rounded-lg shadow-lg transition duration-300">
+                        <div class="text-primary text-4xl mb-4">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Remodeling Services</h3>
+                        <p class="mb-4">Transform your space with our expert remodeling services.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Kitchen remodels</li>
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Bathroom renovations</li>
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Basement finishing</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Service 4 -->
+                    <div class="service-card bg-black p-8 rounded-lg shadow-lg transition duration-300">
+                        <div class="text-primary text-4xl mb-4">
+                            <i class="fas fa-ruler-combined"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Design & Planning</h3>
+                        <p class="mb-4">Comprehensive design services to bring your vision to life.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Architectural design</li>
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> 3D renderings</li>
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Permit assistance</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Service 5 -->
+                    <div class="service-card bg-black p-8 rounded-lg shadow-lg transition duration-300">
+                        <div class="text-primary text-4xl mb-4">
+                            <i class="fas fa-hard-hat"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">General Contracting</h3>
+                        <p class="mb-4">Full-service project management for seamless construction.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Subcontractor coordination</li>
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Quality control</li>
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Budget management</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Service 6 -->
+                    <div class="service-card bg-black p-8 rounded-lg shadow-lg transition duration-300">
+                        <div class="text-primary text-4xl mb-4">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Exterior Services</h3>
+                        <p class="mb-4">Enhance your property's curb appeal and functionality.</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Decks & patios</li>
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Landscaping</li>
+                            <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Fencing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Page -->
+        <section id="projects" class="page-transition py-20 bg-black">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold mb-4 text-primary">Our Projects</h2>
+                    <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+                    <p class="max-w-2xl mx-auto text-lg">A showcase of our recent work and accomplishments</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project 1 -->
+                    <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://images.squarespace-cdn.com/content/v1/65a8583b3f2bb32732bff587/1706130538735-BXT2HUGD47UHH31FX3RU/Luxury-Modern-Home-Entry-Cantilever.jpg" alt="Modern Home Construction" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-80"></div>
+                        <div class="absolute bottom-0 left-0 p-6">
+                            <h3 class="text-xl font-bold text-white">Modern Luxury Home</h3>
+                            <p class="text-primary">Completed: June 2023</p>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300 bg-black bg-opacity-60">
+                            <a href="#" class="">View Details</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://impressionskitchens.com/wp-content/uploads/2023/01/Office-Renovation-Ideas-1.jpg.webp" alt="Office Renovation" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-80"></div>
+                        <div class="absolute bottom-0 left-0 p-6">
+                            <h3 class="text-xl font-bold text-white">Corporate Office Renovation</h3>
+                            <p class="text-primary">Completed: March 2023</p>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300 bg-black bg-opacity-60">
+                            <a href="#" class="bg-primary hover:bg-accent text-black font-bold py-2 px-4 rounded transition duration-300">View Details</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://st.hzcdn.com/simgs/pictures/koekkener/maalmandshandsker-blev-skiftet-ud-med-arbejdshandsker-jke-design-img~92f119310c84ea9a_14-2999-1-4780381.jpg" alt="Kitchen Remodel" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-80"></div>
+                        <div class="absolute bottom-0 left-0 p-6">
+                            <h3 class="text-xl font-bold text-white">Gourmet Kitchen Remodel</h3>
+                            <p class="text-primary">Completed: January 2023</p>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300 bg-black bg-opacity-60">
+                            <a href="#" class="bg-primary hover:bg-accent text-black font-bold py-2 px-4 rounded transition duration-300">View Details</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 4 -->
+                    <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://images.royalbathrooms.co.uk/magefan_blog/black_and_white_bathroom.jpg" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-80"></div>
+                        <div class="absolute bottom-0 left-0 p-6">
+                            <h3 class="text-xl font-bold text-white">Luxury Bathroom Renovation</h3>
+                            <p class="text-primary">Completed: November 2022</p>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300 bg-black bg-opacity-60">
+                            <a href="#" class="bg-primary hover:bg-accent text-black font-bold py-2 px-4 rounded transition duration-300">View Details</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 5 -->
+                    <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://images.trex.com/is/image/trexcompany/transcend-decking-furniture-fountain-spiced-rum-1?$fullwidthgallery$" alt="Custom Deck" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-80"></div>
+                        <div class="absolute bottom-0 left-0 p-6">
+                            <h3 class="text-xl font-bold text-white">Custom Outdoor Deck</h3>
+                            <p class="text-primary">Completed: September 2022</p>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300 bg-black bg-opacity-60">
+                            <a href="#" class="bg-primary hover:bg-accent text-black font-bold py-2 px-4 rounded transition duration-300">View Details</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 6 -->
+                    <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://virtuehomesllc.com/wp-content/uploads/2024/04/IMG-6869-1024x768.jpg" alt="Basement Finishing" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-80"></div>
+                        <div class="absolute bottom-0 left-0 p-6">
+                            <h3 class="text-xl font-bold text-white">Basement Finishing Project</h3>
+                            <p class="text-primary">Completed: July 2022</p>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300 bg-black bg-opacity-60">
+                            <a href="#" class="bg-primary hover:bg-accent text-black font-bold py-2 px-4 rounded transition duration-300">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-12">
+                    <a href="#" class="inline-block bg-primary hover:bg-accent text-black font-bold py-3 px-8 rounded transition duration-300">View All Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="page-transition py-20 bg-secondary">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center">
+                    <div class="lg:w-1/2 mb-12 lg:mb-0 lg:pr-12">
+                        <h2 class="text-4xl font-bold mb-6 text-primary">About Trontonian Construction</h2>
+                        <div class="w-24 h-1 bg-primary mb-6"></div>
+                        <p class="text-lg mb-6">Founded in 2005, Trontonian Construction has grown from a small local contractor to a premier construction firm serving the entire region. Our commitment to quality, integrity, and customer satisfaction has been the foundation of our success.</p>
+                        <p class="text-lg mb-6">We take pride in our team of skilled professionals who bring decades of combined experience to every project. From initial design to final touches, we approach each job with the same level of care and attention to detail.</p>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="text-primary mr-4 mt-1">
+                                    <i class="fas fa-check-circle text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Licensed & Insured</h4>
+                                    <p>Full coverage for your peace of mind on every project.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-primary mr-4 mt-1">
+                                    <i class="fas fa-award text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Award-Winning</h4>
+                                    <p>Recognized for excellence in craftsmanship and design.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-primary mr-4 mt-1">
+                                    <i class="fas fa-users text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Family-Owned</h4>
+                                    <p>Personalized service with the resources of an established firm.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="lg:w-1/2 relative">
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1581093450021-33a9df7cac41?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Construction Team" class="rounded-lg shadow-xl w-full">
+                            <div class="absolute -bottom-6 -right-6 bg-primary p-6 rounded-lg shadow-lg hidden lg:block">
+                                <h3 class="text-2xl font-bold text-black mb-2">18+ Years</h3>
+                                <p class="text-black">Of construction excellence</p>
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-4 mt-8">
+                            <div class="bg-black p-6 rounded-lg shadow-lg">
+                                <h3 class="text-2xl font-bold text-primary mb-2">250+</h3>
+                                <p>Projects Completed</p>
+                            </div>
+                            <div class="bg-black p-6 rounded-lg shadow-lg">
+                                <h3 class="text-2xl font-bold text-primary mb-2">100%</h3>
+                                <p>Satisfaction Guarantee</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Page -->
+        <section id="testimonials" class="page-transition py-20 bg-black">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold mb-4 text-primary">Client Testimonials</h2>
+                    <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+                    <p class="max-w-2xl mx-auto text-lg">Hear what our clients have to say about their experience with Trontonian Construction</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card p-8 rounded-lg">
+                        <div class="flex items-center mb-4">
+                            <div class="text-primary text-2xl mr-4">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="mb-6 italic">"Trontonian Construction transformed our outdated kitchen into a modern masterpiece. Their attention to detail and commitment to quality was evident throughout the entire process."</p>
+                        <div class="flex items-center">
+                            <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Sarah Johnson" class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <h4 class="font-bold"></h4>
+                                <p class="text-sm text-gray-400">TRON</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card p-8 rounded-lg">
+                        <div class="flex items-center mb-4">
+                            <div class="text-primary text-2xl mr-4">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="mb-6 italic">"As a business owner, I needed our office renovation completed on time and on budget. Trontonian delivered exceptional results while minimizing disruption to our operations."</p>
+                        <div class="flex items-center">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="" class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <h4 class="font-bold"></h4>
+                                <p class="text-sm text-gray-400">
+                                  TON</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card p-8 rounded-lg">
+                        <div class="flex items-center mb-4">
+                            <div class="text-primary text-2xl mr-4">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="mb-6 italic">"From the initial design consultation to the final walkthrough, the team at Trontonian was professional, knowledgeable, and a pleasure to work with. Our new home exceeded expectations."</p>
+                        <div class="flex items-center">
+                            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Emily Rodriguez" class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <h4 class="font-bold"></h4>
+                                <p class="text-sm text-gray-400">IAN</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-12 text-center">
+                    <a href="#" class="inline-flex items-center text-primary font-bold">
+                        <span>Read More Reviews</span>
+                        <i class="fas fa-chevron-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hours Page -->
+        <section id="hours" class="page-transition py-20 bg-secondary">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto">
+                    <div class="text-center mb-16">
+                        <h2 class="text-4xl font-bold mb-4 text-primary">Hours of Operation</h2>
+                        <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+                        <p class="max-w-2xl mx-auto text-lg">Our office hours and service availability</p>
+                    </div>
+                    
+                    <div class="bg-black rounded-lg shadow-xl overflow-hidden">
+                        <div class="grid grid-cols-1 md:grid-cols-2">
+                            <div class="p-8 md:p-12">
+                                <h3 class="text-2xl font-bold mb-6 text-primary">Office Hours</h3>
+                                <div class="space-y-4">
+                                    <div class="flex justify-between pb-4 border-b border-gray-800">
+                                        <span>Monday - Friday</span>
+                                        <span class="font-bold">8:00 AM - 5:00 PM</span>
+                                    </div>
+                                    <div class="flex justify-between pb-4 border-b border-gray-800">
+                                        <span>Saturday</span>
+                                        <span class="font-bold">9:00 AM - 2:00 PM</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span>Sunday</span>
+                                        <span class="font-bold">Closed</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="mt-8">
+                                    <h4 class="text-lg font-bold mb-4 text-primary">Emergency Service</h4>
+                                    <p class="mb-4">For urgent construction needs outside regular hours, please call our emergency line:</p>
+                                    <a href="tel:+18005551234" class="text-xl font-bold hover:text-primary transition">9059068347</a>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-primary p-8 md:p-12 flex flex-col justify-center">
+                                <h3 class="text-2xl font-bold mb-6 text-black">Holiday Schedule</h3>
+                                <p class="mb-6 text-black">Our office will be closed on the following holidays:</p>
+                                <ul class="space-y-3 text-black">
+                                    <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-black"></i> New Year's Day</li>
+                                    <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-black"></i> Memorial Day</li>
+                                    <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-black"></i> Independence Day</li>
+                                    <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-black"></i> Labor Day</li>
+                                    <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-black"></i> Thanksgiving Day</li>
+                                    <li class="flex items-center"><i class="fas fa-check-circle mr-2 text-black"></i> Christmas Day</li>
+                                </ul>
+                                
+                                <div class="mt-8">
+                                    <p class="text-black">For projects already in progress, our crews may work on some holidays to meet deadlines. Please check with your project manager for specific schedule details.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-12 bg-black p-8 rounded-lg shadow-lg">
+                        <h3 class="text-2xl font-bold mb-6 text-primary text-center">Service Area</h3>
+                        <p class="text-center mb-6">We proudly serve the following areas with our construction services:</p>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                            <div class="bg-gray-900 py-4 px-2 rounded">Hamilton</div>
+                            <div class="bg-gray-900 py-4 px-2 rounded">Niagara Falls</div>
+                            <div class="bg-gray-900 py-4 px-2 rounded">St. Catharine's</div>
+                            <div class="bg-gray-900 py-4 px-2 rounded">Grimsby</div>
+                            <div class="bg-gray-900 py-4 px-2 rounded">Smithville</div>
+                            <div class="bg-gray-900 py-4 px-2 rounded">Welland</div>
+                            <div class="bg-gray-900 py-4 px-2 rounded">Toronto</div>
+                            <div class="bg-gray-900 py-4 px-2 rounded">Barrie</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Page -->
+        <section id="booking" class="page-transition py-20 bg-black">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto">
+                    <div class="text-center mb-16">
+                        <h2 class="text-4xl font-bold mb-4 text-primary">Book a Consultation</h2>
+                        <div class="w-24 h-1 bg-primary mx-auto mb-6"></div>
+                        <p class="max-w-2xl mx-auto text-lg">Schedule your free consultation with our construction experts</p>
+                    </div>
+                    
+                    <div class="bg-gray-900 rounded-lg shadow-xl overflow-hidden">
+                        <div class="grid grid-cols-1 lg:grid-cols-2">
+                            <div class="p-8 lg:p-12">
+                                <h3 class="text-2xl font-bold mb-6 text-primary">Appointment Request</h3>
+                                <form class="booking-form space-y-6">
+                                    <div>
+                                        <label for="name" class="block mb-2">Full Name</label>
+                                        <input type="text" id="name" class="w-full p-3 rounded" required>
+                                    </div>
+                                    
+                                    <div>
+                                        <label for="email" class="block mb-2">Email Address</label>
+                                        <input type="email" id="email" class="w-full p-3 rounded" required>
+                                    </div>
+                                    
+                                    <div>
+                                        <label for="phone" class="block mb-2">Phone Number</label>
+                                        <input type="tel" id="phone" class="w-full p-3 rounded" required>
+                                    </div>
+                                    
+                                    <div>
+                                        <label for="service" class="block mb-2">Service Needed</label>
+                                        <select id="service" class="w-full p-3 rounded" required>
+                                            <option value="">Select a service</option>
+                                            <option value="residential">Residential Construction</option>
+                                            <option value="commercial">Commercial Construction</option>
+                                            <option value="remodeling">Remodeling Services</option>
+                                            <option value="design">Design & Planning</option>
+                                            <option value="contracting">General Contracting</option>
+                                            <option value="exterior">Exterior Services</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div>
+                                        <label for="date" class="block mb-2">Preferred Date</label>
+                                        <input type="date" id="date" class="w-full p-3 rounded" required>
+                                    </div>
+                                    
+                                    <div>
+                                        <label for="time" class="block mb-2">Preferred Time</label>
+                                        <select id="time" class="w-full p-3 rounded" required>
+                                            <option value="">Select a time</option>
+                                            <option value="morning">Morning (8AM-12PM)</option>
+                                            <option value="afternoon">Afternoon (12PM-4PM)</option>
+                                            <option value="evening">Evening (4PM-7PM)</option>
+                                        </select>
+                                    </div>
+                                    
+                                    <div>
+                                        <label for="message" class="block mb-2">Project Details</label>
+                                        <textarea id="message" rows="4" class="w-full p-3 rounded"></textarea>
+                                    </div>
+                                    
+                                    <button type="submit" class="w-full bg-primary hover:bg-accent text-black font-bold py-3 px-4 rounded transition duration-300">Submit Request</button>
+                                </form>
+                            </div>
+                            
+                            <div class="bg-primary p-8 lg:p-12 flex flex-col justify-center">
+                                <h3 class="text-2xl font-bold mb-6 text-black">What to Expect</h3>
+                                <div class="space-y-6 text-black">
+                                    <div class="flex items-start">
+                                        <div class="text-black mr-4 mt-1">
+                                            <i class="fas fa-calendar-check text-xl"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold">1. Schedule Your Consultation</h4>
+                                            <p>Choose a convenient time for your free, no-obligation consultation.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start">
+                                        <div class="text-black mr-4 mt-1">
+                                            <i class="fas fa-home text-xl"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold">2. On-Site Meeting</h4>
+                                            <p>Our expert will visit your property to assess your needs and discuss options.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start">
+                                        <div class="text-black mr-4 mt-1">
+                                            <i class="fas fa-file-alt text-xl"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold">3. Custom Proposal</h4>
+                                            <p>Receive a detailed proposal tailored to your specific project requirements.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex items-start">
+                                        <div class="text-black mr-4 mt-1">
+                                            <i class="fas fa-thumbs-up text-xl"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold">4. Project Approval</h4>
+                                            <p>Review and approve the proposal to begin your construction project.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="mt-8">
+                                    <h4 class="text-lg font-bold mb-4 text-black">Need Immediate Assistance?</h4>
+                                    <p class="mb-4 text-black">Call us directly to speak with a construction specialist:</p>
+                                    <a href="tel:+18005551234" class="text-xl font-bold text-black hover:underline">9059068347</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 px-6 border-t border-gray-800">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div>
+                    <a href="#" class="text-2xl font-bold text-primary flex items-center mb-4">
+                        <i class="fas fa-hammer mr-2"></i>
+                    <h3 class="text-xl font-bold mb-4 text-primary">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:text-primary transition">Home</a></li>
+                        <li><a href="#services" class="hover:text-primary transition">Services</a></li>
+                        <li><a href="#projects" class="hover:text-primary transition">Projects</a></li>
+                        <li><a href="#about" class="hover:text-primary transition">About Us</a></li>
+                        <li><a href="#testimonials" class="hover:text-primary transition">Testimonials</a></li>
+                        <li><a href="#hours" class="hover:text-primary transition">Hours</a></li>
+                        <li><a href="#booking" class="hover:text-primary transition">Book Now</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-primary">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-primary transition">Residential Construction</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Commercial Construction</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Remodeling Services</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Design & Planning</a></li>
+                        <li><a href="#" class="hover:text-primary transition">General Contracting</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Exterior Services</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-primary">Contact Us</h3>
+                    <address class="not-italic">
+                        <div class="flex items-start mb-4">
+                            <i class="fas fa-map-marker-alt text-primary mr-3 mt-1"></i>
+                            <p>123 Construction Way<br>Building City, BC 12345</p>
+                        </div>
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-phone-alt text-primary mr-3"></i>
+                            <a href="tel:+18005551234" class="hover:text-primary transition">9059068347</a>
+                        </div>
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-envelope text-primary mr-3"></i>
+                            <a href="mailto:info@trontonian.com" class="hover:text-primary transition">info@trontonian.com</a>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-clock text-primary mr-3"></i>
+                            <p>Mon-Fri: 8AM-5PM<br>Sat: 9AM-2PM</p>
+                        </div>
+                    </address>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p>&copy; 2025 Trontonian Construction. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-primary transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-primary transition">Terms of Service</a>
+                    <a href="#" class="hover:text-primary transition">Licenses</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    mobileMenu.classList.add('hidden');
+                    
+                    // Scroll to target
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Form submission
+        const bookingForm = document.querySelector('.booking-form');
+        if (bookingForm) {
+            bookingForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Get form values
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const service = document.getElementById('service').value;
+                const date = document.getElementById('date').value;
+                
+                // Here you would typically send this data to a server
+                // For this example, we'll just show an alert
+                alert(`Thank you, ${name}! Your consultation request for ${service} on ${date} has been received. We'll contact you at ${email} to confirm.`);
+                
+                // Reset form
+                bookingForm.reset();
+            });
+        }
+
+        // Highlight current section in navigation
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            let currentSection = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                
+                if (pageYOffset >= sectionTop - 200 && pageYOffset < sectionTop + sectionHeight - 200) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('text-primary');
+                link.classList.add('text-white');
+                
+                if (link.getAttribute('href') === `#${currentSection}`) {
+                    link.classList.remove('text-white');
+                    link.classList.add('text-primary');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
